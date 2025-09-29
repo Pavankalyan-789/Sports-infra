@@ -30,5 +30,8 @@ sports-infra/
      terraform.tfstate
 
 <img width="1907" height="569" alt="image" src="https://github.com/user-attachments/assets/c93f1c31-937f-404f-93c6-af52e8129ad3" />
-![WhatsApp Image 2025-09-25 at 17 32 12_f77274c3](https://github.com/user-attachments/assets/4a38fb9c-c3c7-45d6-9e68-446178e1f2f0)
+
+<img width="1511" height="527" alt="image" src="https://github.com/user-attachments/assets/351d1563-4328-4620-bf36-f11b3c163620" />
+
+(https://github.com/user-attachments/assets/4a38fb9c-c3c7-45d6-9e68-446178e1f2f0)
 
